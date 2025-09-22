@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 205 43% 92%; /* #D8E6F0 Light grayish-blue */
+    --foreground: 210 25% 25%; /* Dark Slate Blue like for text */
+
+    --card: 205 43% 95%; /* Slightly lighter than background for cards */
+    --card-foreground: 210 25% 25%;
+
+    --popover: 205 43% 95%;
+    --popover-foreground: 210 25% 25%;
+
+    --primary: 205 75% 70%; /* #78B9EB Sky blue */
+    --primary-foreground: 210 25% 15%; /* Darker blue for text on primary */
+
+    --secondary: 205 30% 85%; /* A slightly darker secondary for subtle elements */
+    --secondary-foreground: 210 25% 20%;
+
+    --muted: 205 30% 88%;
+    --muted-foreground: 210 20% 45%;
+
+    --accent: 155 38% 68%; /* #8DCEB0 Pale greenish-blue */
+    --accent-foreground: 155 38% 15%; /* Dark green/blue for text on accent */
+
+    --destructive: 0 72% 51%; /* Default destructive red */
+    --destructive-foreground: 0 0% 98%; /* Light text for destructive */
+
+    --border: 205 25% 80%;
+    --input: 205 25% 85%;
+    --ring: 205 75% 70%; /* Use primary for ring */
+
+    --radius: 0.5rem;
+
+    /* Chart colors */
+    --chart-1: 205 75% 70%; /* Primary */
+    --chart-2: 155 38% 68%; /* Accent */
+    --chart-3: 200 60% 60%; /* Another blue shade */
+    --chart-4: 170 40% 55%; /* Another green/blue shade */
+    --chart-5: 210 50% 50%; /* Medium blue */
+    
+    /* Sidebar specific colors (retained for consistency if sidebar is added later) */
+    --sidebar-background: 205 40% 88%; 
+    --sidebar-foreground: 210 25% 25%;
+    --sidebar-primary: 205 75% 70%;
+    --sidebar-primary-foreground: 210 25% 15%;
+    --sidebar-accent: 155 38% 68%;
+    --sidebar-accent-foreground: 155 38% 15%;
+    --sidebar-border: 205 25% 75%;
+    --sidebar-ring: 205 75% 70%;
+  }
+
+  .dark {
+    --background: 210 25% 15%; 
+    --foreground: 205 40% 88%; 
+
+    --card: 210 25% 20%;
+    --card-foreground: 205 40% 88%;
+
+    --popover: 210 25% 20%;
+    --popover-foreground: 205 40% 88%;
+
+    --primary: 205 75% 70%; 
+    --primary-foreground: 210 25% 10%; 
+
+    --secondary: 210 20% 25%;
+    --secondary-foreground: 205 40% 88%;
+
+    --muted: 210 20% 25%;
+    --muted-foreground: 205 30% 65%;
+
+    --accent: 155 38% 68%; 
+    --accent-foreground: 155 38% 90%;
+
+    --destructive: 0 63% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 20% 30%;
+    --input: 210 20% 30%;
+    --ring: 205 75% 70%;
+
+    /* Chart colors for dark theme */
+    --chart-1: 205 75% 70%;
+    --chart-2: 155 38% 68%;
+    --chart-3: 200 60% 65%;
+    --chart-4: 170 40% 60%;
+    --chart-5: 210 50% 55%;
+
+    /* Dark Sidebar */
+    --sidebar-background: 210 25% 12%;
+    --sidebar-foreground: 205 40% 88%;
+    --sidebar-primary: 205 75% 70%;
+    --sidebar-primary-foreground: 210 25% 10%;
+    --sidebar-accent: 155 38% 68%;
+    --sidebar-accent-foreground: 155 38% 90%;
+    --sidebar-border: 210 20% 25%;
+    --sidebar-ring: 205 75% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
